@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+html{
+    font-size: 62,5%;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   
+}
+/*Estilos header*/
+header{
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(16, 146, 166);
+    color: rgb(255, 255, 255);
+    align-items: center;
+    justify-content: space-between;
+}
+h1{
+    width: 60%;
+    color: rgb(241, 241, 241);
+     font-family: "Lilita One", sans-serif;
+     font-size: 4rem;
+}
+ul{
+    list-style: none;
+}
+a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 2rem;
+    padding-right: 20px;
+}
+
+header nav ul{
+    color: whitesmoke;
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    margin-right: 20px;
+}
+header img h1{
+    width: 50px;
+    gap:15px ;
+}
+/*Estilos main*/
+main {;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+main .textos{
+    width: 50%;
+    text-align: center;
+}
+main .textos h2 span{
+    display: block;
+}
+main .textos .boton {
+    color: rgb(255, 255, 255);
+    background-color: rgb(35, 125, 138);
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    box-shadow: 10px 15px 10px rgb(50, 49, 49);
+}
+main .img{
+    display: flex;
+    justify-content: center;
+}
+main .img img{
+    width: 60%;
+}
+main .textos p{
+    display: block;
+    width: 50%;
+}
+/*estilos generales*/
+body{
+    background-color: rgb(32, 135, 143);
+
+}
+/*estilos para mobile*/
+header
+
