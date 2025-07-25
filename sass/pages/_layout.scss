@@ -1,0 +1,20 @@
+//variables
+@use "../utilidades/variables" as *;
+//mixim
+@use "../utilidades/mixim" as *;
+
+/* mq tablet */
+@media screen and (min-width: 768px){ 
+    main{
+        @include grid (grid, repeat(2, 1fr), repeat (2, 40%,), 10px);
+        .img-cuatro{
+            grid-column: span 2;
+        }
+    }
+}
+div{
+    background-color: red;
+    .generico{
+        @extend div;
+    }
+}

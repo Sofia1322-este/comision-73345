@@ -1,0 +1,38 @@
+//variables
+@use "../utilidades/variables" as *;
+//mixim
+@use "../utilidades/mixim" as *;
+
+/*estilos para mobile*/
+header{
+    @include flex;
+    nav{
+        ul{
+            color: $tipo-color;
+            list-style: none;
+            display: flex;
+            gap: 10px;
+            margin-right: 20px;
+            li{
+                @extend ul;
+            }
+        }
+    }   
+}
+main{
+   height: 80vh;
+   @include grid(grid, 1fr, repeat(3,25%), 10px);
+   margin: 0px 30px;
+   align-content: center;
+   div{
+    img{
+        @include img (100%, 100%); }
+    }
+    .img-dos, .img-cinco{
+        display: none;
+    }
+}
+footer{
+    text-align: center;
+    color: $tipo-color;
+}

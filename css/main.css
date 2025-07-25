@@ -1,0 +1,50 @@
+/* RESET*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* estilos generales*/
+body {
+  background-color: rgb(255, 255, 255);
+}
+
+/*estilos para mobile*/
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header nav ul {
+  color: rgb(152, 143, 20);
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  margin-right: 20px;
+}
+
+main {
+  height: 80vh;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(3, 25%);
+  gap: 10px;
+  margin: 0px 30px;
+  align-content: center;
+}
+main div img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+main .img-dos, main .img-cinco {
+  display: none;
+}
+
+footer {
+  text-align: center;
+  color: rgb(152, 143, 20);
+}
+
+/*# sourceMappingURL=main.css.map */
